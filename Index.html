@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahmoud Shahien - كاتب محتوى إبداعي</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+```
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: #f4f4f4;
+    }
+    
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+    
+    header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 80px 0;
+        text-align: center;
+    }
+    
+    header h1 {
+        font-size: 3em;
+        margin-bottom: 10px;
+        animation: fadeInDown 1s;
+    }
+    
+    header p {
+        font-size: 1.3em;
+        opacity: 0.9;
+    }
+    
+    nav {
+        background: white;
+        padding: 15px 0;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+    
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+    
+    nav a {
+        text-decoration: none;
+        color: #667eea;
+        font-weight: bold;
+        transition: color 0.3s;
+    }
+    
+    nav a:hover {
+        color: #764ba2;
+    }
+    
+    section {
+        padding: 60px 0;
+        background: white;
+        margin: 20px 0;
+    }
+    
+    h2 {
+        text-align: center;
+        font-size: 2.5em;
+        margin-bottom: 40px;
+        color: #667eea;
+    }
+    
+    .about-content {
+        max-width: 800px;
+        margin: 0 auto;
+        text-align: center;
+        font-size: 1.1em;
+        line-height: 1.8;
+    }
+    
+    .skills {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+    }
+    
+    .skill-card {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        padding: 30px;
+        border-radius: 10px;
+        color: white;
+        text-align: center;
+        transition: transform 0.3s;
+    }
+    
+    .skill-card:hover {
+        transform: translateY(-10px);
+    }
+    
+    .skill-card h3 {
+        font-size: 1.5em;
+        margin-bottom: 15px;
+    }
+    
+    .portfolio-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+    }
+    
+    .portfolio-item {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+    }
+    
+    .portfolio-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    
+    .portfolio-item-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        padding: 20px;
+        color: white;
+    }
+    
+    .portfolio-item-header h3 {
+        font-size: 1.3em;
+        margin-bottom: 5px;
+    }
+    
+    .portfolio-item-body {
+        padding: 20px;
+    }
+    
+    .portfolio-item-body p {
+        color: #666;
+        line-height: 1.6;
+    }
+    
+    .badge {
+        display: inline-block;
+        background: #667eea;
+        color: white;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-size: 0.9em;
+        margin-top: 10px;
+    }
+    
+    .contact-info {
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    
+    .contact-info p {
+        font-size: 1.2em;
+        margin: 15px 0;
+    }
+    
+    .contact-btn {
+        display: inline-block;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 15px 40px;
+        border-radius: 50px;
+        text-decoration: none;
+        margin-top: 20px;
+        transition: transform 0.3s;
+    }
+    
+    .contact-btn:hover {
+        transform: scale(1.05);
+    }
+    
+    footer {
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 30px 0;
+        margin-top: 40px;
+    }
+    
+    @keyframes fadeInDown {
+        from {
+            opacity: 0;
+            transform: translateY(-20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    @media (max-width: 768px) {
+        header h1 {
+            font-size: 2em;
+        }
+        
+        nav ul {
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .portfolio-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+```
+
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>محمود شاهين</h1>
+            <p>كاتب محتوى إبداعي | أحول الأفكار إلى محتوى مؤثر</p>
+        </div>
+    </header>
+
+```
+<nav>
+    <ul>
+        <li><a href="#about">عني</a></li>
+        <li><a href="#services">خدماتي</a></li>
+        <li><a href="#portfolio">أعمالي</a></li>
+        <li><a href="#contact">تواصل معي</a></li>
+    </ul>
+</nav>
+
+<section id="about">
+    <div class="container">
+        <h2>من أنا؟</h2>
+        <div class="about-content">
+            <p>مرحباً! أنا محمود شاهين، كاتب محتوى إبداعي متخصص في صناعة محتوى متميز يجمع بين الإبداع والاحترافية. أؤمن بأن الكلمات لها قوة هائلة في التأثير والإقناع، وأسعى دائماً لتقديم محتوى يلامس اهتمامات الجمهور ويحقق أهداف العلامات التجارية.</p>
+            
+            <p>أتخصص في كتابة محتوى متنوع في مجالات الصحة، التكنولوجيا، اللياقة البدنية، والبورصة - مجالات أعشقها وأمتلك شغفاً حقيقياً بالكتابة عنها.</p>
+        </div>
+        
+        <div class="skills">
+            <div class="skill-card">
+                <h3>🏥 الصحة</h3>
+                <p>محتوى طبي دقيق وموثوق يجمع بين المعلومة العلمية والأسلوب السلس</p>
+            </div>
+            <div class="skill-card">
+                <h3>💻 التكنولوجيا</h3>
+                <p>شرح التقنيات المعقدة بطريقة بسيطة ومفهومة للجميع</p>
+            </div>
+            <div class="skill-card">
+                <h3>💪 اللياقة البدنية</h3>
+                <p>محتوى تحفيزي وعملي يساعد القراء على تحقيق أهدافهم الرياضية</p>
+            </div>
+            <div class="skill-card">
+                <h3>📈 البورصة</h3>
+                <p>تحليلات واضحة ومحتوى تعليمي يبسط عالم الاستثمار والأسواق المالية</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="services" style="background: #f9f9f9;">
+    <div class="container">
+        <h2>الخدمات التي أقدمها</h2>
+        <div class="skills">
+            <div class="skill-card">
+                <h3>✍️ كتابة المقالات</h3>
+                <p>مقالات متخصصة ومحسّنة لمحركات البحث (SEO) في مجالات تخصصي</p>
+            </div>
+            <div class="skill-card">
+                <h3>📱 محتوى السوشيال ميديا</h3>
+                <p>بوستات جذابة ومؤثرة تزيد من التفاعل والوصول</p>
+            </div>
+            <div class="skill-card">
+                <h3>📊 الإنفوجرافيك</h3>
+                <p>تصميم محتوى بصري يحول المعلومات المعقدة إلى رسوم توضيحية سهلة الفهم</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="portfolio">
+    <div class="container">
+        <h2>نماذج من أعمالي</h2>
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <div class="portfolio-item-header">
+                    <h3>5 عادات صحية تغير حياتك</h3>
+                    <span class="badge">مقال</span>
+                </div>
+                <div class="portfolio-item-body">
+                    <p>مقال شامل يستعرض أهم العادات الصحية المدعومة بالأبحاث العلمية، مع نصائح عملية لتطبيقها في الحياة اليومية. المقال مكتوب بأسلوب سلس ومحفز يدفع القارئ للتغيير الإيجابي.</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-item-header">
+                    <h3>الذكاء الاصطناعي: مستقبل التكنولوجيا</h3>
+                    <span class="badge">مقال</span>
+                </div>
+                <div class="portfolio-item-body">
+                    <p>دليل شامل يشرح تطبيقات الذكاء الاصطناعي في حياتنا اليومية، مكتوب بلغة بسيطة تناسب القارئ العادي والمتخصص. المقال يجمع بين المعلومة التقنية والأمثلة الواقعية.</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-item-header">
+                    <h3>حملة سوشيال ميديا - برنامج تدريبي</h3>
+                    <span class="badge">سوشيال ميديا</span>
+                </div>
+                <div class="portfolio-item-body">
+                    <p>سلسلة من 10 بوستات لبرنامج تدريبي للياقة البدنية، تجمع بين المحتوى التحفيزي والنصائح العملية. البوستات حققت معدل تفاعل عالي وزادت من متابعي الصفحة بنسبة ملحوظة.</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-item-header">
+                    <h3>دليل المبتدئين للاستثمار في البورصة</h3>
+                    <span class="badge">مقال</span>
+                </div>
+                <div class="portfolio-item-body">
+                    <p>مقال تعليمي شامل يبسط مفاهيم البورصة والاستثمار للمبتدئين، مع أمثلة عملية واستراتيجيات آمنة للبدء. المحتوى مكتوب بأسلوب واضح يزيل الغموض عن عالم الأسواق المالية.</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-item-header">
+                    <h3>إنفوجراف: فوائد التمارين الصباحية</h3>
+                    <span class="badge">إنفوجراف</span>
+                </div>
+                <div class="portfolio-item-body">
+                    <p>تصميم إنفوجراف احترافي يعرض 7 فوائد علمية للتمارين الصباحية بطريقة بصرية جذابة. التصميم يجمع بين المعلومات المفيدة والألوان المريحة للعين مما يسهل مشاركته على السوشيال ميديا.</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-item-header">
+                    <h3>سلسلة: تطبيقات الهاتف التي تحتاجها</h3>
+                    <span class="badge">سوشيال ميديا</span>
+                </div>
+                <div class="portfolio-item-body">
+                    <p>محتوى سوشيال ميديا تفاعلي يستعرض أفضل التطبيقات التقنية في فئات مختلفة. كل بوست يحتوي على وصف مختصر ومميزات التطبيق بأسلوب يشجع على التحميل والتجربة.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" style="background: #f9f9f9;">
+    <div class="container">
+        <h2>لنبدأ العمل معاً</h2>
+        <div class="contact-info">
+            <p>هل تبحث عن كاتب محتوى محترف لمشروعك القادم؟</p>
+            <p>أنا مستعد للعمل على مشروعك وتقديم محتوى إبداعي يحقق أهدافك</p>
+            <a href="mailto:mahmoud.shahien@example.com" class="contact-btn">تواصل معي الآن</a>
+            <p style="margin-top: 30px; color: #666;">
+                📧 mahmoud.shahien@example.com<br>
+                📱 يمكنك إضافة رقم واتساب أو حساباتك على LinkedIn/Twitter
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2025 محمود شاهين - جميع الحقوق محفوظة</p>
+        <p>صُنع بشغف وإبداع ❤️</p>
+    </div>
+</footer>
+```
+
+</body>
+</html>
